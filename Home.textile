@@ -1,4 +1,5 @@
-+                // 开始创建游戏
+<pre><code>
+                // 开始创建游戏
 		System.out.println(FunnyUtil.getGameInfo());
 		int player = 7;
 		// 如果是重新开始游戏，则需调用FunnyUtil.getHomeid()获取房间号
@@ -41,4 +42,6 @@
 				System.out.println("==============================================");
 			    }}.start();
 			
-		}+
+		}
+
+</code></pre>
