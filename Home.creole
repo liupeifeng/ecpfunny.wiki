@@ -1,4 +1,4 @@
-<pre><code>
+{{{
                 // 开始创建游戏
 		System.out.println(FunnyUtil.getGameInfo());
 		int player = 7;
@@ -43,5 +43,5 @@
 			    }}.start();
 			
 		}
+}}}
 
-</code></pre>
